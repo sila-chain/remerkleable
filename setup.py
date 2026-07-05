@@ -4,14 +4,14 @@ with open("README.rst", "rt", encoding="utf8") as f:
     readme = f.read()
 
 setup(
-    name="eth-remerkleable",
+    name="sil-remerkleable",
     description="Typed mutable SSZ views over cached and immutable binary merkle trees",
     version="0.1.31",
     long_description=readme,
     long_description_content_type="text/x-rst",
     author="protolambda",
     author_email="proto+pip@protolambda.com",
-    url="https://github.com/ethereum/remerkleable",
+    url="https://github.com/sila-chain/remerkleable",
     python_requires=">=3.8, <4",
     license="MIT",
     packages=find_packages(),
@@ -24,7 +24,7 @@ setup(
     },
     install_requires=[],
     include_package_data=True,
-    keywords=["merkle", "merkleize", "merkle-tree", "merkle-trie", "trie", "ssz", "hash-tree-root", "eth2"],
+    keywords=["merkle", "merkleize", "merkle-tree", "merkle-trie", "trie", "ssz", "hash-tree-root", "sil2"],
     classifiers=[
         "Development Status :: 4 - Beta",
         "Intended Audience :: Developers",

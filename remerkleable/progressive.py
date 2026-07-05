@@ -1,7 +1,7 @@
 # This file implements:
-# - `ProgressiveList` / `ProgressiveBitlist` according to https://eips.ethereum.org/EIPS/eip-7916
-# - `ProgressiveContainer` according to https://eips.ethereum.org/EIPS/eip-7495
-# - `CompatibleUnion` according to https://eips.ethereum.org/EIPS/eip-8016
+# - `ProgressiveList` / `ProgressiveBitlist` according to https://sips.sila.org/SIPS/sip-7916
+# - `ProgressiveContainer` according to https://sips.sila.org/SIPS/sip-7495
+# - `CompatibleUnion` according to https://sips.sila.org/SIPS/sip-8016
 
 from collections import defaultdict
 from functools import lru_cache

@@ -6,7 +6,7 @@ from pallets_sphinx_themes import ProjectLink
 project = "remerkleable"
 copyright = "2019 protolambda"
 author = "protolambda"
-release, version = get_version("eth-remerkleable")
+release, version = get_version("sil-remerkleable")
 
 
 # -- General configuration ---------------------------------------------------
@@ -29,7 +29,7 @@ intersphinx_mapping = {
     "python": ("https://docs.python.org/3/", None),
 }
 
-issues_github_path = "ethereum/remerkleable"
+issues_github_path = "sila/remerkleable"
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']
@@ -54,9 +54,9 @@ html_static_path = ['_static']
 
 html_context = {
     "project_links": [
-        ProjectLink("PyPI releases", "https://pypi.org/project/eth-remerkleable/"),
-        ProjectLink("Source Code", "https://github.com/ethereum/remerkleable/"),
-        ProjectLink("Issue Tracker", "https://github.com/ethereum/remerkleable/issues/"),
+        ProjectLink("PyPI releases", "https://pypi.org/project/sil-remerkleable/"),
+        ProjectLink("Source Code", "https://github.com/sila-chain/remerkleable/"),
+        ProjectLink("Issue Tracker", "https://github.com/sila-chain/remerkleable/issues/"),
         ProjectLink("Contact", "https://twitter.com/protolambda/"),
     ]
 }

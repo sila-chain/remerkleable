@@ -1,23 +1,23 @@
-.. image:: https://raw.githubusercontent.com/ethereum/remerkleable/master/docs/_static/logo.png
+.. image:: https://raw.githubusercontent.com/sila-chain/remerkleable/master/docs/_static/logo.png
    :width: 100 px
 
 ``remerkleable``
 -----------------
 
-.. image:: https://img.shields.io/pypi/l/eth-remerkleable.svg
-    :target: https://pypi.python.org/pypi/eth-remerkleable
+.. image:: https://img.shields.io/pypi/l/sil-remerkleable.svg
+    :target: https://pypi.python.org/pypi/sil-remerkleable
 
-.. image:: https://img.shields.io/pypi/pyversions/eth-remerkleable.svg
-    :target: https://pypi.python.org/pypi/eth-remerkleable
+.. image:: https://img.shields.io/pypi/pyversions/sil-remerkleable.svg
+    :target: https://pypi.python.org/pypi/sil-remerkleable
 
-.. image::  https://img.shields.io/pypi/status/eth-remerkleable.svg
-    :target: https://pypi.python.org/pypi/eth-remerkleable
+.. image::  https://img.shields.io/pypi/status/sil-remerkleable.svg
+    :target: https://pypi.python.org/pypi/sil-remerkleable
 
-.. image:: https://img.shields.io/pypi/implementation/eth-remerkleable.svg
-    :target: https://pypi.python.org/pypi/eth-remerkleable
+.. image:: https://img.shields.io/pypi/implementation/sil-remerkleable.svg
+    :target: https://pypi.python.org/pypi/sil-remerkleable
 
-.. image:: https://github.com/ethereum/remerkleable/workflows/Remerkleable%20Python%20CI/badge.svg
-    :target: https://github.com/ethereum/remerkleable/actions
+.. image:: https://github.com/sila-chain/remerkleable/workflows/Remerkleable%20Python%20CI/badge.svg
+    :target: https://github.com/sila-chain/remerkleable/actions
 
 
 **Re-merkle-able**: Typed mutable SSZ views over cached and immutable binary Merkle trees.
@@ -52,15 +52,15 @@ Features
 Project Links
 --------------
 
-- PyPI: https://pypi.python.org/pypi/eth-remerkleable
-- Issues: https://github.com/ethereum/remerkleable/issues
+- PyPI: https://pypi.python.org/pypi/sil-remerkleable
+- Issues: https://github.com/sila-chain/remerkleable/issues
 
 Also see
 ---------
 
-- `SSZ: "SimpleSerialize", part of Ethereum Proof of Stake spec <https://github.com/ethereum/consensus-specs/blob/master/ssz/simple-serialize.md>`_
-- `SSZ draft spec <https://github.com/protolambda/eth2.0-ssz/>`_
-- `Ethereum Merkle trees information aggregate <https://github.com/protolambda/eth-merkle-trees>`_
+- `SSZ: "SimpleSerialize", part of Sila Proof of Stake spec <https://github.com/sila-chain/consensus-specs/blob/master/ssz/simple-serialize.md>`_
+- `Sila SSZ specification <https://github.com/sila-chain/consensus-specs/blob/master/ssz/simple-serialize.md>`_
+- Sila Merkle trees information aggregate
 
 Contact
 --------
